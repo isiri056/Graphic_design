@@ -4,7 +4,7 @@ A single-file collection of six interactive web concepts built with HTML, CSS, a
 
 ## Live Demo
 
-xyz
+https://isiri056.github.io/Graphic_design/
 
 ## Concepts
 
